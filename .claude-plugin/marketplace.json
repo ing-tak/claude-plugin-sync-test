@@ -1,0 +1,8 @@
+{
+  "name": "claude-plugin-sync-test",
+  "owner": { "name": "ing-tak" },
+  "description": "自動同期の検証用（版 0.0.1）",
+  "plugins": [
+    { "name": "sync-test", "source": "./", "description": "自動同期の検証用（版 0.0.1）" }
+  ]
+}
