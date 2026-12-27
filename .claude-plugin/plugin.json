@@ -1,6 +1,6 @@
 {
   "name": "sync-test",
-  "version": "0.0.1",
-  "description": "自動同期の検証用（版 0.0.1）",
+  "version": "0.0.2",
+  "description": "自動同期の検証用（版 0.0.2）",
   "author": { "name": "ing-tak" }
 }
